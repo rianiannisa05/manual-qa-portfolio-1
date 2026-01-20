@@ -12,9 +12,9 @@ The purpose of these test cases is to ensure the Admin functionality works corre
 - Valid Employee Name: Jobin Sam
 - Invalid Employee Name: 
 - Status: Enabled
-- Valid New Employee Name: Rara A
-- Valid New Username: raraa
-- Password for valid New Employee : 
+- Valid New Employee Name for Admin : Rara A
+- Valid New Username Name for ESS : raraa
+- Valid Password's New Employee for Admin : 123admin
 
 ---
 
@@ -28,4 +28,20 @@ The purpose of these test cases is to ensure the Admin functionality works corre
 | TC-AD-04 | Success search user using valid employee name (Positive Case) | Success access Admin menu | 1. Input valid Employee name in Employee name field<br>2. Valid name will be showing dropdown from employee name field<b>3. Click search | Employee name that has been inputted will be showing in user list |
 | TC-AD-05 | Failed search user using invalid employee name (Negative Case) | Success access Admin menu | 1. Input invalid employee name in Employee name field | "No Records Found" will be showing dropdown from employee name field |
 | TC-AD-06 | Success to filter user based on status (Positive Case) | Success access Admin menu | 1. Choose a status in Status dropdown<br>2. Click Search button | User with status enabled will be showing in user list |
-| TC-AD-07 | Success add an admin user (Positive Case) | Success access Admin menu | 1. Click Add button then it will navigated to Add User page<br> 2. Choose Admin in User Role dropdown<br> 3. Choose enabled in Status dropdown<br> 4. 
+| TC-AD-07 | Success add an Admin user (Positive Case) | Success access Admin menu | 1. Click Add button then it will navigated to Add User page<br> 2. Choose Admin in User Role dropdown<br> 3. Choose enabled in Status dropdown<br> 4. Input Valid New Employee Name for Admin in Employee Name field<br>5. Input Valid Password's New Employee for Admin in Password field<br>6. Input Valid Password's New Employee for Admin in Confirm Password field<br> 7. Click ok | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
