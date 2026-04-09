@@ -18,8 +18,8 @@ The purpose of these test cases is to ensure the login functionality works corre
 
 | Test Case ID | Test Scenario (Positive/Negative Case) | Preconditions | Test Steps | Expected Result |
 |-------------|---------------|------------|----------------|----------|--------|
-| TC-LOGIN-01 | Success Login (Positive Case) | Success access login page | 1. Enter valid username<br>2. Enter valid password<br>3. Click Login | User is successfully logged in and redirected to dashboard |
-| TC-LOGIN-02 | Failed Login - input invalid username (Negative Case) | Success access login page | 1. Enter invalid username<br>2. Enter valid password<br>3. Click Login | User is failed login and it show "Invalid credentials" message |
+|  | Success Login (Positive Case) | Success access login page | 1. Enter valid username<br>2. Enter valid password<br>3. Click Login | User is successfully logged in and redirected to dashboard |
+| TC-LOGIN-02 | Failed Login - input invalid username (Negative Case) | Success access login page | 1. Enter invalid username<br>2. Enter valid password<br>3. Click Login | User can not login and it show "Invalid credentials" message |
 | TC-LOGIN-03 | Failed Login - input invalid password (Negative Case) | Success access login page | 1. Enter valid username<br>2. Enter invalid password<br>3. Click Login | User is failed login and it show "Invalid credentials" message |
 | TC-LOGIN-04 | Failed Login - username field is blank (Negative Case) | Success access login page | 1. Enter valid password<br>2. Click Login | User is failed login and it show "required" message under username field|
 | TC-LOGIN-05 | Failed Login - password field is blank (Negative Case) | Success access login page | 1. Enter valid username <br>2. Click Login | User is failed login and it show "required" message under password field|

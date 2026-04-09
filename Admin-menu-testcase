@@ -1,0 +1,47 @@
+#Admin Menu Test Cases
+
+##Overview
+This document contains manual test cases for the Admin menu feature of https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+The purpose of these test cases is to ensure the Admin functionality works correctly.
+
+
+## Test Data
+- Valid Username: Admin
+- Invalid Username: 123admin
+- User Role: ESS
+- Valid Employee Name: Jobin Sam
+- Invalid Employee Name: 
+- Status: Enabled
+- Valid New Employee Name for Admin : Rara A
+- Valid New Username Name for ESS : raraa
+- Valid Password's New Employee for Admin : 123admin
+
+---
+
+## Test Cases
+
+| Test Case ID | Test Scenario (Positive/Negative Case) | Preconditions | Test Steps | Expected Result |
+|-------------|---------------|------------|----------------|----------|--------|
+| TC-AD-01 | Success search user using valid username (Positive Case) | Success access Admin menu | 1. Input valid Username in username field<br>2. Click search button | It will show the user based on valid Username in user list |
+| TC-AD-02 | Failed search user using invalid username (Negative Case) | Success access Admin menu | 1. Input invalid Username in username field<br>2. Click search button | It will show nothing in user list |
+| TC-AD-03 | Success filter user based on User Role (Positive Case) | Success access Admin menu | 1. Click User Role dropdown<br> 2. Choose a User Role<br> 3. Click search button | User with User Role that has been chosen will be showing in user list |
+| TC-AD-04 | Success search user using valid employee name (Positive Case) | Success access Admin menu | 1. Input valid Employee name in Employee name field<br>2. Valid name will be showing dropdown from employee name field<b>3. Click search | Employee name that has been inputted will be showing in user list |
+| TC-AD-05 | Failed search user using invalid employee name (Negative Case) | Success access Admin menu | 1. Input invalid employee name in Employee name field | "No Records Found" will be showing dropdown from employee name field |
+| TC-AD-06 | Success to filter user based on status (Positive Case) | Success access Admin menu | 1. Choose a status in Status dropdown<br>2. Click Search button | User with status enabled will be showing in user list |
+| TC-AD-07 | Success add an Admin user (Positive Case) | Success access Admin menu | 1. Click Add button then it will navigated to Add User page<br> 2. Choose Admin in User Role dropdown<br> 3. Choose enabled in Status dropdown<br> 4. Input Valid New Employee Name for Admin in Employee Name field<br>5. Input Valid Password's New Employee for Admin in Password field<br>6. Input Valid Password's New Employee for Admin in Confirm Password field<br> 7. Click ok | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
